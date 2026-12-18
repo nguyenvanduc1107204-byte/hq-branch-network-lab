@@ -3,7 +3,7 @@
 CCNA course final lab (BKACAD). A 6-router HQ and Branch network configured end to end.
 
 ## Topology
-![Topology](topology.png)
+![Topology](screenshot/topology.png)
 ## Addressing Table
 
 | Device | Interface | IPv4 Address | Default Gateway |
@@ -58,8 +58,8 @@ CCNA course final lab (BKACAD). A 6-router HQ and Branch network configured end 
 ## Verification
 | Requirement | Command | Result |
 |---|---|---|
-| OSPF adjacency | `show ip ospf neighbor` | ![](screenshots/ospf-neighbor.png) |
-| NAT | `show ip nat translations` | ![](screenshots/nat-translations.png) |
+| OSPF adjacency | `show ip ospf neighbor` | ![](screenshot/ospf-neighbor.png) |
+| NAT | `show ip nat translations` | ![](screenshot/nat-translations.png) |
 
 ## How to open
 Open `lab.pkt` with Cisco Packet Tracer. Device configs are in `configs/`.c
