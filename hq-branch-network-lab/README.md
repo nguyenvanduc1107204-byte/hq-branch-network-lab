@@ -4,7 +4,7 @@ A company network with a Head Quarter (HQ) and a Branch office, configured end t
 
 ## 1\. Network Topology
 
-!\[Topology](topology.png)
+![Topology](topology.png)
 
 ### Architecture Overview
 
